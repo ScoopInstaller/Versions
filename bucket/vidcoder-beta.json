@@ -29,15 +29,15 @@
     "checkver": {
         "github": "https://api.github.com/repos/RandomEngy/VidCoder/releases",
         "jsonpath": "$[?(@.target_commitish == 'beta')].tag_name",
-        "regex": "v((?<num>[\\d.]+)-beta)"
+        "regex": "v([\\d.]+-beta)"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/RandomEngy/VidCoder/releases/download/v$version/VidCoder-$matchNum-Beta-x64-Portable.exe#/dl.7z"
+                "url": "https://github.com/RandomEngy/VidCoder/releases/download/v$version/VidCoder-$matchHead-Beta-x64-Portable.exe#/dl.7z"
             },
             "arm64": {
-                "url": "https://github.com/RandomEngy/VidCoder/releases/download/v$version/VidCoder-$matchNum-Beta-arm64-Portable.exe#/dl.7z"
+                "url": "https://github.com/RandomEngy/VidCoder/releases/download/v$version/VidCoder-$matchHead-Beta-arm64-Portable.exe#/dl.7z"
             }
         }
     }
