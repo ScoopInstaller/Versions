@@ -2,7 +2,10 @@
     "version": "2.4.1.104_canary_2026-11-28",
     "homepage": "https://www.duplicati.com/",
     "description": "A free, open source, backup client that securely stores encrypted, incremental, compressed backups on cloud storage services and remote file servers. This is the Canary release.",
-    "license": "MIT",
+    "license": {
+        "identifier": "MIT,Proprietary",
+        "url": "https://raw.githubusercontent.com/duplicati/duplicati/refs/heads/master/LICENSE"
+    },
     "notes": [
         "If you want Dupilicati to run at the startup of your system, run: (requires administrator privileges)",
         "start \"$dir\\Duplicati.WindowsService.exe\" -Verb 'RunAs' -ArgumentList 'install'",
