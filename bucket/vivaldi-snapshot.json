@@ -1,16 +1,16 @@
 {
     "homepage": "https://vivaldi.com/",
     "description": "An innovatively designed web browser, based on Blink, for users in Vivaldi.net community that replaced departed My Opera",
-    "version": "7.7.3832.3",
+    "version": "8.4.4250.3",
     "license": "https://vivaldi.com/privacy/vivaldi-end-user-license-agreement/",
     "architecture": {
         "64bit": {
-            "url": "https://downloads.vivaldi.com/snapshot/Vivaldi.7.7.3832.3.x64.exe#/dl.7z",
-            "hash": "bc5a3596139d34a391c5328ffc4d3ee2f33ac896486d32799e816d12edf7fb98"
+            "url": "https://downloads.vivaldi.com/snapshot/Vivaldi.8.4.4250.3.x64.exe#/dl.7z",
+            "hash": "6ab273f20152214e4fc3bd251c43ef4ed37dee9ce9a21082fb37ba0c876a2670"
         },
-        "32bit": {
-            "url": "https://downloads.vivaldi.com/snapshot/Vivaldi.7.7.3832.3.exe#/dl.7z",
-            "hash": "0a143e7007504397f290f1cdd643ab47eac245b887fcf80de5938d4e345d9426"
+        "arm64": {
+            "url": "https://downloads.vivaldi.com/snapshot/Vivaldi.8.4.4250.3.arm64.exe#/dl.7z",
+            "hash": "c4abcf30dd002c05ad0ae7f6586db457be82337a5830fbd3e7f677db0b10fc04"
         }
     },
     "installer": {
@@ -38,8 +38,8 @@
             "64bit": {
                 "url": "https://downloads.vivaldi.com/snapshot/Vivaldi.$version.x64.exe#/dl.7z"
             },
-            "32bit": {
-                "url": "https://downloads.vivaldi.com/snapshot/Vivaldi.$version.exe#/dl.7z"
+            "arm64": {
+                "url": "https://downloads.vivaldi.com/snapshot/Vivaldi.$version.arm64.exe#/dl.7z"
             }
         }
     }
