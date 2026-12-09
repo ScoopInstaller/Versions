@@ -1,16 +1,16 @@
 {
-    "version": "1796704079",
+    "version": "1796777655",
     "description": "An open-source remote desktop software, written in Rust.",
     "homepage": "https://github.com/rustdesk/rustdesk",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/rustdesk/rustdesk/releases/download/nightly/rustdesk-1.5.4-x86_64.exe#/RustDesk.exe",
-            "hash": "624eb1499822c12a4daac71fe475c4bd5aebba7bec23a95f016f26268d37286e"
+            "url": "https://github.com/rustdesk/rustdesk/releases/download/nightly/rustdesk-1.5.5-x86_64.exe#/RustDesk.exe",
+            "hash": "497e3e375bde51183db23c32a868cb62e86dc88dc3c8fef5afa89bdab7a7482b"
         },
         "32bit": {
-            "url": "https://github.com/rustdesk/rustdesk/releases/download/nightly/rustdesk-1.5.4-x86-sciter.exe#/RustDesk.exe",
-            "hash": "9e3e0b3c8c2315b83b8c04d374600eaad16d86f620da143b71dc2fb4687fb326"
+            "url": "https://github.com/rustdesk/rustdesk/releases/download/nightly/rustdesk-1.5.5-x86-sciter.exe#/RustDesk.exe",
+            "hash": "0402b2bb7880fa6d54c88d595cf0e277be0f3f304dadee0f3e95124db3071f27"
         }
     },
     "shortcuts": [
