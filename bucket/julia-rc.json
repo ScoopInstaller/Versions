@@ -11,7 +11,7 @@
             "extract_dir": "julia-1.14.0-beta2"
         }
     },
-    "bin": "bin\\julia.exe",
+    "bin": "bin/julia.exe",
     "checkver": {
         "url": "https://github.com/JuliaLang/www.julialang.org/raw/main/config.md",
         "regex": "(?m:^upcoming_release *= *\"([0-9.a-z-]+)\"$)"
@@ -29,7 +29,7 @@
     },
     "shortcuts": [
         [
-            "bin\\julia.exe",
+            "bin/julia.exe",
             "Julia"
         ]
     ]
