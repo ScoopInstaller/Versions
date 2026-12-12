@@ -1,45 +1,36 @@
 {
-    "version": "1.14.0-beta1",
+    "version": "1.14.0-beta2",
     "description": "The Julia programming language (Release Candidate)",
     "homepage": "https://julialang.org/",
     "license": "MIT",
     "notes": "The `juliaup` tool supports installing and using different versions of Julia simultaneously.",
     "architecture": {
         "64bit": {
-            "url": "https://julialang-s3.julialang.org/bin/winnt/x64/1.14/julia-1.14.0-beta1-win64.zip",
-            "hash": "021723e572d25ab806ca7db76991b92a1edf818e1ad6e3bb8ad6e7bdaee90a47",
-            "extract_dir": "julia-1.14.0-beta1"
-        },
-        "32bit": {
-            "url": "https://julialang-s3.julialang.org/bin/winnt/x86/1.14/julia-1.14.0-beta1-win32.zip",
-            "hash": "4cb0c52dda92be4a47ca2e4b62558bdd045f7268a784e4beb5bcc3ecec7e5515",
-            "extract_dir": "julia-1.14.0-beta1"
+            "url": "https://julialang-s3.julialang.org/bin/winnt/x64/1.14/julia-1.14.0-beta2-win64.zip",
+            "hash": "087a4ef92c579dd33275e2e2756a95176eddc7ef1175b5dc2f629f10e29842f8",
+            "extract_dir": "julia-1.14.0-beta2"
         }
     },
-    "bin": "bin\\julia.exe",
+    "bin": "bin/julia.exe",
+    "shortcuts": [
+        [
+            "bin/julia.exe",
+            "Julia"
+        ]
+    ],
     "checkver": {
         "url": "https://github.com/JuliaLang/www.julialang.org/raw/main/config.md",
-        "regex": "(?m:^upcoming_release *= *\"([0-9.a-z-]+)\"$)"
+        "regex": "(?m)^upcoming_release *= *\"([0-9.a-z-]+)\"$"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
                 "url": "https://julialang-s3.julialang.org/bin/winnt/x64/$majorVersion.$minorVersion/julia-$version-win64.zip",
                 "extract_dir": "julia-$version"
-            },
-            "32bit": {
-                "url": "https://julialang-s3.julialang.org/bin/winnt/x86/$majorVersion.$minorVersion/julia-$version-win32.zip",
-                "extract_dir": "julia-$version"
             }
         },
         "hash": {
             "url": "https://julialang-s3.julialang.org/bin/checksums/julia-$version.sha256"
         }
-    },
-    "shortcuts": [
-        [
-            "bin\\julia.exe",
-            "Julia"
-        ]
-    ]
+    }
 }

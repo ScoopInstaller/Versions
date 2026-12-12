@@ -16,10 +16,16 @@
             "extract_dir": "julia-1.10.14"
         }
     },
-    "bin": "bin\\julia.exe",
+    "bin": "bin/julia.exe",
+    "shortcuts": [
+        [
+            "bin/julia.exe",
+            "Julia"
+        ]
+    ],
     "checkver": {
         "url": "https://github.com/JuliaLang/www.julialang.org/raw/main/config.md",
-        "regex": "(?m:^lts_release *= *\"([0-9.]+)\"$)"
+        "regex": "(?m)^lts_release *= *\"([0-9.]+)\"$"
     },
     "autoupdate": {
         "architecture": {
@@ -35,11 +41,5 @@
         "hash": {
             "url": "https://julialang-s3.julialang.org/bin/checksums/julia-$version.sha256"
         }
-    },
-    "shortcuts": [
-        [
-            "bin\\julia.exe",
-            "Julia"
-        ]
-    ]
+    }
 }
