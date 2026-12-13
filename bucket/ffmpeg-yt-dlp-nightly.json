@@ -1,5 +1,5 @@
 {
-    "version": "20261212-129923-ga50110f517",
+    "version": "20261213-129943-ge31778ac9c",
     "description": "FFmpeg nightly build for yt-dlp.",
     "homepage": "https://github.com/yt-dlp/FFmpeg-Builds",
     "license": "MIT",
@@ -8,19 +8,19 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-12-12-07-12/ffmpeg-N-129923-ga50110f517-win64-gpl.zip",
-            "hash": "7916cfabd875b6f89e8f83d203961754a7ad1fd1fee83536167b94c353bbed56",
-            "extract_dir": "ffmpeg-N-129923-ga50110f517-win64-gpl"
+            "url": "https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-12-13-05-47/ffmpeg-N-129943-ge31778ac9c-win64-gpl.zip",
+            "hash": "4f92906d5b46669c5f23394427f6bd0034255895847978d4d25d7834e804a0bf",
+            "extract_dir": "ffmpeg-N-129943-ge31778ac9c-win64-gpl"
         },
         "32bit": {
-            "url": "https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-12-12-07-12/ffmpeg-N-129923-ga50110f517-win32-gpl.zip",
-            "hash": "1a3334caffa2f4d71c8a1ab29eb1b51ace84875663cedd93bff70d1fec03e085",
-            "extract_dir": "ffmpeg-N-129923-ga50110f517-win32-gpl"
+            "url": "https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-12-13-05-47/ffmpeg-N-129943-ge31778ac9c-win32-gpl.zip",
+            "hash": "0d36dabb2fe13d8520fcf127d62d7054a76c8187cbb57745b028a6a1c43abe61",
+            "extract_dir": "ffmpeg-N-129943-ge31778ac9c-win32-gpl"
         },
         "arm64": {
-            "url": "https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-12-12-07-12/ffmpeg-N-129923-ga50110f517-winarm64-gpl.zip",
-            "hash": "386819e8e444f39bf70c1e26c3af03e2f2dae4e177f82f312789a31e0d37fa89",
-            "extract_dir": "ffmpeg-N-129923-ga50110f517-winarm64-gpl"
+            "url": "https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-12-13-05-47/ffmpeg-N-129943-ge31778ac9c-winarm64-gpl.zip",
+            "hash": "9943f5895615d020a2b25dc252bfa9798e2a7524f2a8ff8281b5718fdd887789",
+            "extract_dir": "ffmpeg-N-129943-ge31778ac9c-winarm64-gpl"
         }
     },
     "bin": [
