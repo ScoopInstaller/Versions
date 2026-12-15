@@ -1,5 +1,5 @@
 {
-    "version": "3.34.23",
+    "version": "3.35.2",
     "description": "The AI Code Editor",
     "homepage": "https://www.cursor.com/",
     "license": {
@@ -9,12 +9,12 @@
     "innosetup": true,
     "architecture": {
         "64bit": {
-            "url": "https://downloads.cursor.com/production/33714e40ca193af7d35bce37ea8f21bc8f26ec32/win32/x64/user-setup/CursorUserSetup-x64-3.34.23.exe",
-            "hash": "451b23bf60fdaa4c73aeaa07a13922216439c186ca14d06fa9f0b07f52a61178"
+            "url": "https://downloads.cursor.com/production/bf57e92d402eec10a6feed2465f869170b46445e/win32/x64/user-setup/CursorUserSetup-x64-3.35.2.exe",
+            "hash": "00252dc9492c89fc57e2a4c0797b6c0149118022e53f09f0a2387d83e1c63792"
         },
         "arm64": {
-            "url": "https://downloads.cursor.com/production/33714e40ca193af7d35bce37ea8f21bc8f26ec32/win32/arm64/user-setup/CursorUserSetup-arm64-3.34.23.exe",
-            "hash": "91665f65c9e7c352c738170109b0ec2d5ce5c4d44c30ada2ed04da13fcd05857"
+            "url": "https://downloads.cursor.com/production/bf57e92d402eec10a6feed2465f869170b46445e/win32/arm64/user-setup/CursorUserSetup-arm64-3.35.2.exe",
+            "hash": "5cef9b326ab845abf93470961aa6f402d349770f4fb7700fcad17b6120b6c742"
         }
     },
     "extract_dir": "{code_GetDestDir}",
