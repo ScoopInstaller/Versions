@@ -1,6 +1,6 @@
 {
     "##": "Please keep the key properties of games/prismlauncher and versions/prismlauncher-git in sync.",
-    "version": "12.0.0-4866-ecb8293",
+    "version": "12.0.0-4877-4ecd732",
     "description": "An open source Minecraft launcher with the ability to manage multiple instances, accounts and mods. Focused on user freedom and free redistributability.",
     "homepage": "https://prismlauncher.org/",
     "license": "GPL-3.0-only",
@@ -13,12 +13,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://nightly.link/PrismLauncher/PrismLauncher/actions/runs/50572608177/PrismLauncher-Windows-MSVC-Portable-ecb8293-Debug.zip",
-            "hash": "65c9e5ceb123494ddbc6688407ef7a8f61b2aebec9cfcc3c802c4a55c6b9f288"
+            "url": "https://nightly.link/PrismLauncher/PrismLauncher/actions/runs/50612911943/PrismLauncher-Windows-MSVC-Portable-4ecd732-Debug.zip",
+            "hash": "23ca410ee308cbd2de86be723b9375a3dda2a69f51a2680c141e5db26a881411"
         },
         "arm64": {
-            "url": "https://nightly.link/PrismLauncher/PrismLauncher/actions/runs/50572608177/PrismLauncher-Windows-MSVC-arm64-Portable-ecb8293-Debug.zip",
-            "hash": "413ecad5a482f87cd46027084d33a30a7d8ba1f11a8164a04276ef3ef8385383"
+            "url": "https://nightly.link/PrismLauncher/PrismLauncher/actions/runs/50612911943/PrismLauncher-Windows-MSVC-arm64-Portable-4ecd732-Debug.zip",
+            "hash": "1d5263fbae65b58de25bc3075769460e22f2b37ddc9cfc764c9c3770af90ab46"
         }
     },
     "pre_install": [
