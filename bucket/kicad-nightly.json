@@ -1,12 +1,12 @@
 {
-    "version": "11.0.0.rc1.260.g57c10c0b43",
+    "version": "11.0.0.rc1.310.gee3e4456e7",
     "description": "Nightly build of KiCAD, an electronics design automation (EDA) suite.",
     "homepage": "https://kicad.org",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://downloads.kicad.org/kicad/windows/explore/nightlies/download/kicad-nightly-11.0.0.rc1.260.g57c10c0b43-x86_64.exe#/dl.7z",
-            "hash": "9c30a86f86fb60e68ccc167893ade8c995f5f4b5544f78dbd4418cdc177eaa52"
+            "url": "https://downloads.kicad.org/kicad/windows/explore/nightlies/download/kicad-nightly-11.0.0.rc1.310.gee3e4456e7-x86_64.exe#/dl.7z",
+            "hash": "0fc4a22a6cd64b9cf0ada08b07423d4dd89baf1781c13c1ebd908846f28b56f2"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$*\", \"$dir\\Uninst*\" -Recurse",

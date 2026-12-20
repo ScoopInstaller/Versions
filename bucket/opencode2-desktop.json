@@ -1,5 +1,5 @@
 {
-    "version": "2.6.4",
+    "version": "2.6.6",
     "description": "The open source AI coding agent",
     "homepage": "https://opencode.ai",
     "license": "MIT",
@@ -10,12 +10,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://opencode.ai/files/bin/2.6.4/opencode-desktop-win-x64.zip",
-            "hash": "7c72ab6d507c6b99bce75b8b781a66e7527094faeeb145feb7f2353814b8ed39"
+            "url": "https://opencode.ai/files/bin/2.6.6/opencode-desktop-win-x64.zip",
+            "hash": "0f64d725b9bedf221493f6dc077d67859645c958e44028f97246746d2bc78995"
         },
         "arm64": {
-            "url": "https://opencode.ai/files/bin/2.6.4/opencode-desktop-win-arm64.zip",
-            "hash": "44ec97a78d824e2f3641a9714ec64cb46e68feef4959e05dcc7fd6f24fed679d"
+            "url": "https://opencode.ai/files/bin/2.6.6/opencode-desktop-win-arm64.zip",
+            "hash": "396bf779a89814e81ac998c4e81b28eeebca0a217eaa1187228baaffcbdd8d14"
         }
     },
     "pre_install": "& \"$env:SystemRoot\\System32\\icacls.exe\" \"$dir\" /grant '*S-1-15-2-2:(OI)(CI)(RX)'",
