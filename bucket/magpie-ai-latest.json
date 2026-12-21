@@ -1,16 +1,16 @@
 {
-    "version": "0.1.7012",
+    "version": "0.1.7041",
     "description": "Unified model, provider, and gateway manager for AI coding agents (latest version).",
     "homepage": "https://usemagpie.ai",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.7012/magpie-windows-amd64.exe#/magpie.exe",
-            "hash": "d128ac65c79b72447948c39b755e60953166dea932994ee1a81845e8af5f5463"
+            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.7041/magpie-windows-amd64.exe#/magpie.exe",
+            "hash": "37f377f1ab8c057d1693fbae77ad6ee65d6f7ddeed5d60d8f80768a0c737a0d4"
         },
         "arm64": {
-            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.7012/magpie-windows-arm64.exe#/magpie.exe",
-            "hash": "1619b7ecff77f6a26184920734415cf8b3732413b01e3fd75857e237e662bbee"
+            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.7041/magpie-windows-arm64.exe#/magpie.exe",
+            "hash": "a839d1d6f5e53482f47c3cd950af2597d695b79a80d055347cf6f34adc8e4524"
         }
     },
     "pre_install": [
@@ -19,6 +19,7 @@
         "    @{ noAutoUpdate = $true } | ConvertTo-Json | Set-Content -LiteralPath \"$dir\\data\\settings.json\" -Force -Encoding ASCII",
         "}"
     ],
+    "bin": "magpie.exe",
     "shortcuts": [
         [
             "magpie.exe",
