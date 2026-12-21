@@ -1,5 +1,5 @@
 {
-    "version": "0.18.0-dev.1873",
+    "version": "0.18.0-dev.1926",
     "description": "General-purpose programming language designed for robustness, optimality, and maintainability.",
     "homepage": "https://ziglang.org/",
     "license": "MIT",
@@ -8,19 +8,19 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://ziglang.org/builds/zig-x86_64-windows-0.18.0-dev.1873+bcde4971f.zip",
-            "hash": "2ac25eca05d3b0717af18be29fecaceb93fff8ad24b1ba2162cd9fd7b0dd04fd",
-            "extract_dir": "zig-x86_64-windows-0.18.0-dev.1873+bcde4971f"
+            "url": "https://ziglang.org/builds/zig-x86_64-windows-0.18.0-dev.1926+f34eb1057.zip",
+            "hash": "2be633b36bcb092a374d7db4f2b4e4af71cf5befec7259391e80685048b1f0f1",
+            "extract_dir": "zig-x86_64-windows-0.18.0-dev.1926+f34eb1057"
         },
         "32bit": {
-            "url": "https://ziglang.org/builds/zig-x86-windows-0.18.0-dev.1873+bcde4971f.zip",
-            "hash": "696095ecaa11aa2dd61cd7f405a03f24c30c6103333eb5a8f87cee394c676652",
-            "extract_dir": "zig-x86-windows-0.18.0-dev.1873+bcde4971f"
+            "url": "https://ziglang.org/builds/zig-x86-windows-0.18.0-dev.1926+f34eb1057.zip",
+            "hash": "dd64581d3cacc63e42da0e697732742142c45cf199841d5aea9da1c4fc41734c",
+            "extract_dir": "zig-x86-windows-0.18.0-dev.1926+f34eb1057"
         },
         "arm64": {
-            "url": "https://ziglang.org/builds/zig-aarch64-windows-0.18.0-dev.1873+bcde4971f.zip",
-            "hash": "7a8949164a1369b91244dda5db0aa82867f42470a866ddb99ac47a0432f250e8",
-            "extract_dir": "zig-aarch64-windows-0.18.0-dev.1873+bcde4971f"
+            "url": "https://ziglang.org/builds/zig-aarch64-windows-0.18.0-dev.1926+f34eb1057.zip",
+            "hash": "b494f2c81dba6a54d1a20ef3d0809f5b749c4587eb8f5ea3e4d7c642fa5e7f40",
+            "extract_dir": "zig-aarch64-windows-0.18.0-dev.1926+f34eb1057"
         }
     },
     "bin": "zig.exe",
