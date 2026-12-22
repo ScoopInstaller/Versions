@@ -1,16 +1,16 @@
 {
-    "version": "2026.12.21",
+    "version": "2026.12.22",
     "description": "Command-line program to download image-galleries and -collections from several image hosting sites.",
     "homepage": "https://github.com/mikf/gallery-dl",
     "license": "GPL-2.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/gdl-org/builds/releases/download/2026.12.21/gallery-dl_windows.exe#/gallery-dl.exe",
-            "hash": "1cab3adb9dd497043f28cf40e662357a5130ddf0e34d19fa154cb1ce3bd040be"
+            "url": "https://github.com/gdl-org/builds/releases/download/2026.12.22/gallery-dl_windows.exe#/gallery-dl.exe",
+            "hash": "9c02d19bbebc0725a08c91f9255f4a65a0003502da4c89f1beb41bfd09f59372"
         },
         "32bit": {
-            "url": "https://github.com/gdl-org/builds/releases/download/2026.12.21/gallery-dl_windows_x86.exe#/gallery-dl.exe",
-            "hash": "860e13de62e50087602c94d11176412768a46735957be69fe33fc7b0a96022d5"
+            "url": "https://github.com/gdl-org/builds/releases/download/2026.12.22/gallery-dl_windows_x86.exe#/gallery-dl.exe",
+            "hash": "db7686dd546e9470679c53995f8b1329bfceaf71fa7354da72a3ca9c7c893661"
         }
     },
     "pre_install": "if (-not (Test-Path \"$persist_dir\\gallery-dl.conf\")) { Set-Content \"$dir\\gallery-dl.conf\" '{}' -Encoding Ascii | Out-Null }",
