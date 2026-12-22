@@ -1,12 +1,12 @@
 {
-    "version": "3.35.1-dev0-2158.853242e6a",
+    "version": "3.35.1-dev0-2159.e6bf43edd",
     "description": "A free implementation of the Remote Desktop Protocol (RDP).",
     "homepage": "https://www.freerdp.com/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://ci.freerdp.com/job/freerdp-nightly-windows/2158/arch=win64,label=vs2017/artifact/*zip*/archive.zip",
-            "hash": "46518e75c4c0887c5d58563877d6c56b3730ec82d5b34cd97022a9c02a69472e"
+            "url": "https://ci.freerdp.com/job/freerdp-nightly-windows/2159/arch=win64,label=vs2017/artifact/*zip*/archive.zip",
+            "hash": "64784a15248c828ca573b216a402f86f253ea0d3b9d61ecba2efd26db51a8453"
         }
     },
     "extract_dir": "archive\\install\\bin",
