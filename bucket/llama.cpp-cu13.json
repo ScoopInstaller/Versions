@@ -1,16 +1,16 @@
 {
-    "version": "b13665",
+    "version": "b13678",
     "description": "Inference of LLaMA model in pure C/C++ (CUDA 13 version)",
     "homepage": "https://llama.app",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13665/llama-b13665-bin-win-cuda-13.5-x64.zip",
-            "hash": "41102be790b0ea5c574b076d26a7ae59d4277e9ea25c43042842c22e00178c00"
+            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13678/llama-b13678-bin-win-cuda-13.5-x64.zip",
+            "hash": "1bba3aa0785ee699e037322b0c493a4d0e78f8800d3698992e6132723f18dee7"
         },
         "arm64": {
-            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13665/llama-b13665-bin-win-cuda-13.5-arm64.zip",
-            "hash": "c44a4ff1a9970fcb57630170eacde6dae77341be8b486b3fd935c466765446fd"
+            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13678/llama-b13678-bin-win-cuda-13.5-arm64.zip",
+            "hash": "00c717f576f9e5cda82de81ce7640c452dc5a19efa7d9cc7fc469a690cadfee6"
         }
     },
     "bin": [
