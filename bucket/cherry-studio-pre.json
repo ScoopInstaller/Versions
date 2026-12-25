@@ -1,16 +1,16 @@
 {
-    "version": "2.0.0-rc.5",
+    "version": "2.2.6",
     "description": "A desktop client that supports for multiple LLM providers (Pre-release).",
     "homepage": "https://cherry-ai.com",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.0.0-rc.5/Cherry-Studio-2.0.0-rc.5-x64-portable.exe#/Cherry-Studio.exe",
-            "hash": "2bb0e6ffb8a7be3b07f6a604b32fb11a820255fa8c6d4a6f065c09b43f254a59"
+            "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.6/Cherry-Studio-2.2.6-win-x64-portable.exe#/Cherry-Studio.exe",
+            "hash": "9d0808716a53cd6a9ba9a525f042624e07f65501f5c95a5d9bf0e8f455315d54"
         },
         "arm64": {
-            "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.0.0-rc.5/Cherry-Studio-2.0.0-rc.5-arm64-portable.exe#/Cherry-Studio.exe",
-            "hash": "437350e7d2d254cb42b1280a32e385dd7e10beee2a587ff0638c6d3b326009df"
+            "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.6/Cherry-Studio-2.2.6-win-arm64-portable.exe#/Cherry-Studio.exe",
+            "hash": "2a34ff1d93b7a1a7b748d39052751530c3f797f80e93c1b40d1c530bf27c19a7"
         }
     },
     "shortcuts": [
@@ -22,16 +22,16 @@
     "persist": "data",
     "checkver": {
         "github": "https://api.github.com/repos/CherryHQ/cherry-studio/releases",
-        "jsonpath": "$[?(@.prerelease == true)].tag_name",
+        "jsonpath": "$[0].tag_name",
         "regex": "v([\\w.-]+)"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v$version/Cherry-Studio-$version-x64-portable.exe#/Cherry-Studio.exe"
+                "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v$version/Cherry-Studio-$version-win-x64-portable.exe#/Cherry-Studio.exe"
             },
             "arm64": {
-                "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v$version/Cherry-Studio-$version-arm64-portable.exe#/Cherry-Studio.exe"
+                "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v$version/Cherry-Studio-$version-win-arm64-portable.exe#/Cherry-Studio.exe"
             }
         }
     }
