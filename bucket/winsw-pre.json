@@ -17,7 +17,7 @@
     "checkver": {
         "github": "https://api.github.com/repos/winsw/winsw/releases",
         "jsonpath": "$[?(@.prerelease == true)].tag_name",
-        "regex": "v(?<version>[\\w-.]+)"
+        "regex": "v(?<version>[\\d.]+-[\\w.]+)"
     },
     "autoupdate": {
         "architecture": {
