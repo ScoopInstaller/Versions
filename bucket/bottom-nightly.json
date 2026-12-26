@@ -1,20 +1,20 @@
 {
-    "version": "20261225-236b2d08-1798158751",
+    "version": "20261225-60b83f03-1798229918",
     "description": "Graphical process/system monitor",
     "homepage": "https://github.com/ClementTsang/bottom",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ClementTsang/bottom/releases/download/nightly-236b2d08-1798158751/bottom_x86_64-pc-windows-msvc.zip",
-            "hash": "137dca8eece0cd7dce0331ac35f14519b4c548be43785b2c3fa3b9e04fde5425"
+            "url": "https://github.com/ClementTsang/bottom/releases/download/nightly-60b83f03-1798229918/bottom_x86_64-pc-windows-msvc.zip",
+            "hash": "2e2a18f10af8fea9c155d7f8dd619077518fe54bf6169a1b0ea873198a8a8770"
         },
         "32bit": {
-            "url": "https://github.com/ClementTsang/bottom/releases/download/nightly-236b2d08-1798158751/bottom_i686-pc-windows-msvc.zip",
-            "hash": "5b79d5ad2d0e3819aa1b9585cb6d0cd7f825b81beaecb4faef062e535566fcae"
+            "url": "https://github.com/ClementTsang/bottom/releases/download/nightly-60b83f03-1798229918/bottom_i686-pc-windows-msvc.zip",
+            "hash": "eb923fc0e146c1cb8beccdf381ede193b0ea47bebfe130cf6859fc159a126261"
         },
         "arm64": {
-            "url": "https://github.com/ClementTsang/bottom/releases/download/nightly-236b2d08-1798158751/bottom_aarch64-pc-windows-msvc.zip",
-            "hash": "403b3fab996dc9cb5c01cec0e9fadbea0f5fe1037e33f59b62c6474c13900395"
+            "url": "https://github.com/ClementTsang/bottom/releases/download/nightly-60b83f03-1798229918/bottom_aarch64-pc-windows-msvc.zip",
+            "hash": "de13784e7a4196d3b755827318ead05d5e0b2d8251cf9f0aca17709bbb999da2"
         }
     },
     "bin": "btm.exe",
