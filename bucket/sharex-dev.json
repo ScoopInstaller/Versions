@@ -1,12 +1,12 @@
 {
-    "version": "22.5.0.2222",
+    "version": "22.5.0.2224",
     "description": "Screen capture, file sharing and productivity tool. (Dev. Version)",
     "homepage": "https://getsharex.com",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ShareX/DevBuilds/releases/download/v22.5.0.2222/ShareX-22.5.0.2222-portable-x64.zip",
-            "hash": "4b428c4fba11e681da4c5c0db580f3e8bfd035aa67e885ba47091c2cf8310d5d"
+            "url": "https://github.com/ShareX/DevBuilds/releases/download/v22.5.0.2224/ShareX-22.5.0.2224-portable-x64.zip",
+            "hash": "f3b9c35e1e82cc96e8db4fe390b225ec194fc00b19dfdd8a12e6171d0616c3d8"
         }
     },
     "pre_install": "if (!(Test-Path \"$persist_dir\\PersonalPath.cfg\")) { New-Item \"$dir\\PersonalPath.cfg\" | Out-Null }",
