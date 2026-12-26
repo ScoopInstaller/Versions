@@ -8,11 +8,11 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://download.tsi.telecom-paristech.fr/gpac/new_builds/gpac_latest_head_win64.exe#/dl.7z",
+            "url": "https://download.tsi.telecom-paristech.fr/gpac/new_builds/win64/gpac-26.08-DEV-rev629-g1a3a9e7d-master-x64.exe#/dl.7z",
             "hash": "aff07728f199664aae9d732034c2b717555eab0b05111a35781be7367800b7d2"
         },
         "32bit": {
-            "url": "https://download.tsi.telecom-paristech.fr/gpac/new_builds/gpac_latest_head_win32.exe#/dl.7z",
+            "url": "https://download.tsi.telecom-paristech.fr/gpac/new_builds/win32/gpac-26.08-DEV-rev629-g1a3a9e7d-master-win32.exe#/dl.7z",
             "hash": "1a70e36151039f34fd4c3b0a5b292069578e992a1d128def45aa2608b41096ba"
         }
     },
@@ -35,10 +35,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://download.tsi.telecom-paristech.fr/gpac/new_builds/gpac_latest_head_win64.exe#/dl.7z"
+                "url": "https://download.tsi.telecom-paristech.fr/gpac/new_builds/win64/gpac-$version-x64.exe#/dl.7z"
             },
             "32bit": {
-                "url": "https://download.tsi.telecom-paristech.fr/gpac/new_builds/gpac_latest_head_win32.exe#/dl.7z"
+                "url": "https://download.tsi.telecom-paristech.fr/gpac/new_builds/win32/gpac-$version-win32.exe#/dl.7z"
             }
         }
     }
