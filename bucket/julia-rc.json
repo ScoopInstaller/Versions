@@ -1,14 +1,14 @@
 {
-    "version": "1.14.0-rc1",
+    "version": "1.14.0-rc2",
     "description": "The Julia Programming Language (Release Candidate)",
     "homepage": "https://julialang.org/",
     "license": "MIT",
     "notes": "The `juliaup` tool supports installing and using different versions of Julia simultaneously.",
     "architecture": {
         "64bit": {
-            "url": "https://julialang-s3.julialang.org/bin/winnt/x64/1.14/julia-1.14.0-rc1-win64.zip",
-            "hash": "339aa6dea4fdeadb2424f54dc74d6a79d009cea516e204af696dae7f38f40c05",
-            "extract_dir": "julia-1.14.0-rc1"
+            "url": "https://julialang-s3.julialang.org/bin/winnt/x64/1.14/julia-1.14.0-rc2-win64.zip",
+            "hash": "e21d5817b901b08ca3083e467c460b1bde2bab8d12e72eafbe964a212a9478c5",
+            "extract_dir": "julia-1.14.0-rc2"
         }
     },
     "bin": "bin/julia.exe",
