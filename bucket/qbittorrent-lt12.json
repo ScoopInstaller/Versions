@@ -12,7 +12,7 @@
             "hash": "c1dbc00e64808cf8ea47cf3daae54073df9221cdeee6f3f92b3c07e0f23f7520"
         }
     },
-    "pre_install": "Remove-Item -LiteralPath \"$dir\\`$PLUGINSDIR\", \"$dir\\uninst.exe\" -Force -Recurse",
+    "pre_install": "\"$dir\\`$PLUGINSDIR\", \"$dir\\uninst.exe\" | Where-Object { Test-Path -LiteralPath $_ } | ForEach-Object { Remove-Item -LiteralPath $_ -Force -Recurse }",
     "bin": [
         [
             "qbittorrent.exe",
