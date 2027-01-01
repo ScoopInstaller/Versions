@@ -1,5 +1,5 @@
 {
-    "version": "20270101.1",
+    "version": "20270101.3",
     "homepage": "https://www.swift.org/",
     "description": "A general-purpose programming language built using a modern approach to safety, performance, and software design patterns.",
     "license": "Apache-2.0",
@@ -13,12 +13,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/thebrowsercompany/swift-build/releases/download/20270101.1/installer-amd64.exe#/swiftsetup.exe",
-            "hash": "bef8832995c208fee7493e51561e86cf35226885963ccf95cc1e38f32cc76f22"
+            "url": "https://github.com/thebrowsercompany/swift-build/releases/download/20270101.3/installer-amd64.exe#/swiftsetup.exe",
+            "hash": "1c4a308542aaeed6d736289892f926e7559ca0e9ac4bfd77d62c5dd685c20718"
         },
         "arm64": {
-            "url": "https://github.com/thebrowsercompany/swift-build/releases/download/20270101.1/installer-arm64.exe#/swiftsetup.exe",
-            "hash": "96247477eeaf73b560ff15d05d3ac7dd5a9b45deeced34eea262c83b09782539"
+            "url": "https://github.com/thebrowsercompany/swift-build/releases/download/20270101.3/installer-arm64.exe#/swiftsetup.exe",
+            "hash": "9c5500a2c09a54aaabcafd294a0f9c4a3aa53598ce1782afb6c9690ccaa3bee6"
         }
     },
     "pre_install": [
