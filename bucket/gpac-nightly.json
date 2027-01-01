@@ -1,19 +1,19 @@
 {
-    "version": "2.1-DEV-rev118",
+    "version": "26.08-DEV-rev629-g1a3a9e7d-master",
     "description": "Multimedia framework developed for research and academic purposes",
-    "homepage": "https://gpac.wp.imt.fr/",
+    "homepage": "https://gpac.io/",
     "license": "LGPL-2.1-or-later",
     "suggest": {
         "vcredist": "extras/vcredist2022"
     },
     "architecture": {
         "64bit": {
-            "url": "http://download.tsi.telecom-paristech.fr/gpac/new_builds/win64/gpac-2.1-DEV-rev118-gc4aa2456-master-x64.exe#/dl.7z",
-            "hash": "f9a36532e10052cb8416bf2c9660c420052d2861fe2094c66a0fdc010301e048"
+            "url": "https://download.tsi.telecom-paristech.fr/gpac/new_builds/win64/gpac-26.08-DEV-rev629-g1a3a9e7d-master-x64.exe#/dl.7z",
+            "hash": "aff07728f199664aae9d732034c2b717555eab0b05111a35781be7367800b7d2"
         },
         "32bit": {
-            "url": "http://download.tsi.telecom-paristech.fr/gpac/new_builds/win32/gpac-2.1-DEV-rev118-gc4aa2456-master-win32.exe#/dl.7z",
-            "hash": "c98f6e0b0f0cb0461ab06dd6696fb88903d99e8103169e7dd6c087da53c4ac88"
+            "url": "https://download.tsi.telecom-paristech.fr/gpac/new_builds/win32/gpac-26.08-DEV-rev629-g1a3a9e7d-master-win32.exe#/dl.7z",
+            "hash": "1a70e36151039f34fd4c3b0a5b292069578e992a1d128def45aa2608b41096ba"
         }
     },
     "pre_install": [
@@ -22,24 +22,23 @@
     ],
     "bin": [
         "gpac.exe",
-        "mp4box.exe",
-        "mp4client.exe"
+        "mp4box.exe"
     ],
     "persist": [
         "Storage",
         "GPAC.cfg"
     ],
     "checkver": {
-        "url": "https://gpac.wp.imt.fr/downloads/gpac-nightly-builds/",
-        "regex": "win64/gpac-([\\d.]+\\-DEV\\-rev\\d+)-(?<commit>\\w+)-master-x64\\.exe"
+        "url": "https://download.tsi.telecom-paristech.fr/gpac/new_builds/win64/",
+        "regex": "gpac-([\\d.]+-DEV-rev\\d+-g[0-9a-f]+-master)-x64\\.exe"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "http://download.tsi.telecom-paristech.fr/gpac/new_builds/win64/gpac-$version-$matchCommit-master-x64.exe#/dl.7z"
+                "url": "https://download.tsi.telecom-paristech.fr/gpac/new_builds/win64/gpac-$version-x64.exe#/dl.7z"
             },
             "32bit": {
-                "url": "http://download.tsi.telecom-paristech.fr/gpac/new_builds/win32/gpac-$version-$matchCommit-master-win32.exe#/dl.7z"
+                "url": "https://download.tsi.telecom-paristech.fr/gpac/new_builds/win32/gpac-$version-win32.exe#/dl.7z"
             }
         }
     }
