@@ -1,0 +1,43 @@
+{
+    "version": "13.68",
+    "description": "Production releases of ExifTool for reading, writing and editing file metadata.",
+    "homepage": "https://exiftool.org",
+    "license": "GPL-1.0-or-later|Artistic-1.0-Perl",
+    "architecture": {
+        "64bit": {
+            "url": "https://download.sourceforge.net/project/exiftool/exiftool-13.68_64.zip",
+            "hash": "5a8826d52ecbf52147ad97326b00b35e00168b83fa068931f11be3984295b7bf",
+            "extract_dir": "exiftool-13.68_64"
+        },
+        "32bit": {
+            "url": "https://download.sourceforge.net/project/exiftool/exiftool-13.68_32.zip",
+            "hash": "a2b66c93fe7019ce695a885eacbff8851983c9014d771cb4d3d0bef0732378e8",
+            "extract_dir": "exiftool-13.68_32"
+        }
+    },
+    "pre_install": "Copy-Item \"$dir\\exiftool(-k).exe\" \"$dir\\exiftool.exe\"",
+    "bin": [
+        "exiftool.exe",
+        "exiftool(-k).exe"
+    ],
+    "checkver": {
+        "url": "https://fastapi.metacpan.org/v1/release/Image-ExifTool",
+        "jsonpath": "$.version"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://download.sourceforge.net/project/exiftool/exiftool-$version_64.zip",
+                "extract_dir": "exiftool-$version_64"
+            },
+            "32bit": {
+                "url": "https://download.sourceforge.net/project/exiftool/exiftool-$version_32.zip",
+                "extract_dir": "exiftool-$version_32"
+            }
+        },
+        "hash": {
+            "url": "https://downloads.sourceforge.net/project/exiftool/checksums-$version.txt",
+            "regex": "$basename.*?$sha256"
+        }
+    }
+}
