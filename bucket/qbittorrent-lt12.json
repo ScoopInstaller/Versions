@@ -1,0 +1,43 @@
+{
+    "version": "5.3.2",
+    "description": "BitTorrent client built with Qt 6 and libtorrent 1.2.",
+    "homepage": "https://www.qbittorrent.org",
+    "license": {
+        "identifier": "GPL-3.0-or-later",
+        "url": "https://github.com/qbittorrent/qBittorrent/blob/HEAD/COPYING"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://downloads.sourceforge.net/project/qbittorrent/qbittorrent-win32/qbittorrent-5.3.2/qbittorrent_5.3.2_lt12_x64_setup.exe#/dl.7z",
+            "hash": "c1dbc00e64808cf8ea47cf3daae54073df9221cdeee6f3f92b3c07e0f23f7520"
+        }
+    },
+    "pre_install": "\"$dir\\`$PLUGINSDIR\", \"$dir\\uninst.exe\" | Where-Object { Test-Path -LiteralPath $_ } | ForEach-Object { Remove-Item -LiteralPath $_ -Force -Recurse }",
+    "bin": [
+        [
+            "qbittorrent.exe",
+            "qbittorrent-lt12"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "qbittorrent.exe",
+            "qBittorrent (libtorrent 1.2)"
+        ]
+    ],
+    "persist": [
+        "profile",
+        "qt.conf"
+    ],
+    "checkver": {
+        "sourceforge": "qbittorrent/qbittorrent-win32",
+        "regex": "qbittorrent_([\\d.]+)_lt12_x64_setup\\.exe(?!\\.)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://downloads.sourceforge.net/project/qbittorrent/qbittorrent-win32/qbittorrent-$version/qbittorrent_$version_lt12_x64_setup.exe#/dl.7z"
+            }
+        }
+    }
+}
