@@ -1,15 +1,15 @@
 {
-    "version": "4.2.3-2",
+    "version": "4.4.0-1",
     "description": "A free and open source geographic information system (GIS), with optional projection grids",
     "homepage": "https://www.qgis.org/",
     "license": "GPL-2.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://download.qgis.org/downloads/QGIS-Grids-OSGeo4W-4.2.3-2.msi",
-            "hash": "d509c5216adc54b4bea1a5edfb8095c62064ad1c129d9b1c414b3f3c6690b10f"
+            "url": "https://download.qgis.org/downloads/QGIS-Grids-OSGeo4W-4.4.0-1.msi",
+            "hash": "c5ad3a15ca72dd2eecc973cbf6802c09564dc6f90475bd5fc24757907abb3a02"
         }
     },
-    "extract_dir": "QGIS 4.2.3",
+    "extract_dir": "QGIS 4.4.0",
     "post_install": [
         "if (-not $global) {",
         "  (Get-Content \"$dir\\etc\\postinstall\\qgis.bat\" -Raw).Replace('\"%WINDIR%\\regedit\" /s', '\"%SystemRoot%\\System32\\reg.exe\" import') |",
@@ -27,7 +27,7 @@
     "checkver": {
         "url": "https://github.com/qgis/QGIS-Website/raw/main/data/conf.json",
         "jsonpath": "$.lr_grids_msi",
-        "regex": "/QGIS-Grids-OSGeo4W-([\\d.]+(-\\d+)?)\\.msi"
+        "regex": "/QGIS-Grids-OSGeo4W-([\\d.]+(?:-\\d+)?)\\.msi"
     },
     "autoupdate": {
         "architecture": {
