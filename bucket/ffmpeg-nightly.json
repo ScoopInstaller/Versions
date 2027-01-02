@@ -1,18 +1,18 @@
 {
-    "version": "20270101-131247-g98908e3a4e",
+    "version": "20270102-131317-gd4f93a3bbf",
     "description": "A complete, cross-platform solution to record, convert and stream audio and video.",
     "homepage": "https://ffmpeg.org",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2027-01-01-12-40/ffmpeg-N-131247-g98908e3a4e-win64-gpl.zip",
-            "hash": "d45714ddc9f76c7f310dff68f4a4e4e4b14a4238ac19e786222fab6f06d92bcd",
-            "extract_dir": "ffmpeg-N-131247-g98908e3a4e-win64-gpl"
+            "url": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2027-01-02-12-40/ffmpeg-N-131317-gd4f93a3bbf-win64-gpl.zip",
+            "hash": "e6de330de8ab28173b93451be509147902bc054c082c08e05fbec4f0b88406e2",
+            "extract_dir": "ffmpeg-N-131317-gd4f93a3bbf-win64-gpl"
         },
         "arm64": {
-            "url": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2027-01-01-12-40/ffmpeg-N-131247-g98908e3a4e-winarm64-gpl.zip",
-            "hash": "7388cfb08677b8720bfbe1098ee3dfb788e329db6fa082061e76fd1b47f8c46c",
-            "extract_dir": "ffmpeg-N-131247-g98908e3a4e-winarm64-gpl"
+            "url": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2027-01-02-12-40/ffmpeg-N-131317-gd4f93a3bbf-winarm64-gpl.zip",
+            "hash": "6a9a3a91d9c208a5c953a5a17e2bd12a049d9f7e41b72d58aedf4a651ac9a5e7",
+            "extract_dir": "ffmpeg-N-131317-gd4f93a3bbf-winarm64-gpl"
         }
     },
     "bin": [
