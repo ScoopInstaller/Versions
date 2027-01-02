@@ -1,12 +1,12 @@
 {
-    "version": "154.0.8035.0-r1688799",
+    "version": "162.0.8235.0-r1781115",
     "description": "An open-source browser project that aims to build a safer, faster, and more stable way for all users to experience the web.",
     "homepage": "https://www.chromium.org",
     "license": "BSD-3-Clause",
     "architecture": {
         "64bit": {
-            "url": "https://storage.googleapis.com/chromium-browser-snapshots/Win_x64/1688799/chrome-win.zip",
-            "hash": "cf7fc487d750a02559567dde558b5d53a3632f37e828e95dee948bcd99910c6f"
+            "url": "https://storage.googleapis.com/chromium-browser-snapshots/Win_x64/1781115/chrome-win.zip",
+            "hash": "a322aa214ba3c50762b7a90456ae511507d9a03cb6df7373b714d4c8aae04f05"
         }
     },
     "extract_dir": "chrome-win",
@@ -32,8 +32,13 @@
     ],
     "persist": "User Data",
     "checkver": {
-        "url": "https://chromium.woolyss.com/api/?os=windows&bit=64&editor=%22The%20Chromium%20Authors%22&out=string",
-        "regex": "version=(?<chromeVersion>[\\d.]+);revision=(?<build>[\\d]+)",
+        "script": [
+            "$build = Invoke-RestMethod \"https://storage.googleapis.com/chromium-browser-snapshots/Win_x64/LAST_CHANGE\"",
+            "$commit = (Invoke-RestMethod \"https://storage.googleapis.com/chromium-browser-snapshots/Win_x64/$build/REVISIONS\").got_revision",
+            "$chromeVersion = ConvertFrom-StringData ([System.Text.Encoding]::UTF8.GetString([System.Convert]::FromBase64String((Invoke-RestMethod \"https://chromium.googlesource.com/chromium/src/+/$commit/chrome/VERSION?format=TEXT\"))))",
+            "Write-Output \"$($chromeVersion.MAJOR).$($chromeVersion.MINOR).$($chromeVersion.BUILD).$($chromeVersion.PATCH) $build\""
+        ],
+        "regex": "(?<chromeVersion>\\d+\\.\\d+\\.\\d+\\.\\d+) (?<build>\\d+)",
         "replace": "${chromeVersion}-r${build}"
     },
     "autoupdate": {
